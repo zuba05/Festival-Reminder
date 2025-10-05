@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <!-- User Greeting -->
+    <TextView
+        android:id="@+id/textView_getname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello User"
+        android:textStyle="bold"
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:layout_margin="5dp" />
+
+    <!-- Selected Date -->
+    <TextView
+        android:id="@+id/textView_getdate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your chosen date is: 2025-01-01"
+        android:textStyle="bold"
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:layout_margin="5dp" />
+
+    <!-- Festival Image -->
+    <ImageView
+        android:id="@+id/imageView_img_festival"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/special"
+        android:layout_gravity="center"
+        android:layout_margin="10dp" />
+
+    <!-- Festival Description -->
+    <TextView
+        android:id="@+id/textView_contentsfes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="About the Festival"
+        android:textStyle="bold"
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:layout_margin="5dp" />
+
+</LinearLayout>

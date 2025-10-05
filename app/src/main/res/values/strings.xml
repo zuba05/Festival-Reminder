@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Festival Reminder</string>
+
+    <string name="Mid_Autumn_Festival">About the Festival: The Mid-Autumn Festival is a traditional harvest festival celebrated by Chinese and Vietnamese people. It involves moon gazing, eating mooncakes, and family reunions.</string>
+
+    <string name="Christmas">About the Festival: Christmas is celebrated on December 25th with gifts, decorations, and family gatherings. It commemorates the birth of Jesus Christ and is a major cultural holiday worldwide.</string>
+
+    <string name="New_Year">About the Festival: New Year\'s Day is on January 1st. People celebrate with fireworks, parties, and resolutions for the new year. It marks the beginning of the Gregorian calendar year.</string>
+</resources>
