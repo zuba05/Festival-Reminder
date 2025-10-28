@@ -1,9 +1,18 @@
 <resources>
-    <string name="app_name">Festival Reminder</string>
+    <string name="app_name">🎉 Festival Reminder</string>
 
-    <string name="Mid_Autumn_Festival">About the Festival: The Mid-Autumn Festival is a traditional harvest festival celebrated by Chinese and Vietnamese people. It involves moon gazing, eating mooncakes, and family reunions.</string>
+    <string name="mid_autumn_festival">The Mid-Autumn Festival, also known as the Moon Festival, is a traditional harvest festival celebrated by Chinese and Vietnamese people. Families gather to admire the bright moon, eat mooncakes, and light lanterns.</string>
 
-    <string name="Christmas">About the Festival: Christmas is celebrated on December 25th with gifts, decorations, and family gatherings. It commemorates the birth of Jesus Christ and is a major cultural holiday worldwide.</string>
+    <string name="christmas">Christmas is an annual festival commemorating the birth of Jesus Christ, observed primarily on December 25th. It\'s celebrated with gift-giving, family gatherings, decorations, and festive meals.</string>
 
-    <string name="New_Year">About the Festival: New Year\'s Day is on January 1st. People celebrate with fireworks, parties, and resolutions for the new year. It marks the beginning of the Gregorian calendar year.</string>
+    <string name="new_year">New Year\'s Day marks the beginning of the calendar year. People celebrate with fireworks, parties, special foods, and making resolutions for the new year ahead.</string>
+
+    <string name="no_festival">No major festival found for this date. Enjoy your day! 🌟</string>
+
+    <string name="welcome_message">Welcome to Festival Reminder!</string>
+    <string name="enter_name_hint">Enter your beautiful name</string>
+    <string name="pick_date_hint">Choose a special date</string>
+    <string name="check_festival_button">🎊 Check Festival</string>
+    <string name="hello_user">Hello, %s! 👋</string>
+    <string name="chosen_date">Selected Date: %s</string>
 </resources>

@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="primary_color">#FF6200EE</color>  <!-- Main Theme Color -->
+    <color name="secondary_color">#FFBB86FC</color>  <!-- Accent Color -->
+    <color name="background_color">#FFF5F5F5</color> <!-- Background Color -->
+    <color name="card_background">#FFFFFF</color> <!-- Card Background Color -->
+    <color name="text_primary">#333333</color> <!-- Main Text Color -->
+    <color name="text_secondary">#757575</color> <!-- Secondary Text Color -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="festival_color">#FF03DAC5</color> <!-- Special Festival Color -->
+    <color name="highlight_color">#FF4081</color> <!-- Highlight Color -->
+    <color name="button_color">#FF5722</color> <!-- Button Color -->
+    <color name="input_border_color">#FF8C00</color> <!-- Input Border Color -->
+    <color name="gradient_start">#FF2A62D6</color> <!-- Gradient Start Color -->
+    <color name="gradient_end">#FF6A4DFF</color> <!-- Gradient End Color -->
 </resources>
